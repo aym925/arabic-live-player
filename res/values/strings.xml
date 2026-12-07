@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">البث المباشر العربي</string>
+    <string name="enter_stream_link">أدخل رابط البث هنا</string>
+    <string name="play_button">تشغيل البث</string>
+    <string name="stop_button">إيقاف</string>
+    <string name="buffering">جاري التحميل...</string>
+    <string name="ready">جاهز للتشغيل</string>
+    <string name="error">خطأ في تشغيل البث</string>
+</resources>
